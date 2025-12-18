@@ -1,0 +1,4 @@
+.card-img-custom {
+  height: 140px; 
+  object-fit: cover;
+}
